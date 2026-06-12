@@ -14,6 +14,7 @@ function App() {
       <p>Math test: 5 + 3 = {add(5, 3)}</p>
       <div>
         <button onClick={() => setCount(count + 1)}>Count: {count}</button>
+        <button onClick={() => setCount(0)} style={{marginLeft: '10px'}}>Reset</button>
       </div>
     </div>
   )
